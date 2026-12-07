@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="ESM.Api/ESM.Api.csproj" />
+  <Project Path="ESM.Application/ESM.Application.csproj" />
+  <Project Path="ESM.Business/ESM.Business.csproj" />
+  <Project Path="ESM.Data/ESM.Data.csproj" />
+  <Project Path="ESM.NotificationWorker/ESM.NotificationWorker.csproj" Id="d0022a85-70d5-4e5d-9fb0-773afec7e616" />
+</Solution>
